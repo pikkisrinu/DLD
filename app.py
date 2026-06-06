@@ -20,7 +20,7 @@ DB_PATH = "dld_units.db"
 DB_GZ_PATH = "dld_units.db.gz"
 
 # GitHub Release config — change these to your repo
-GITHUB_REPO = os.environ.get("GITHUB_REPO", "NABILNET-ORG/dld-unit-finder")
+GITHUB_REPO = os.environ.get("GITHUB_REPO", "pikkisrinu/dld")
 GITHUB_RELEASE_TAG = "latest-data"
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")  # Only needed for private repos
 
